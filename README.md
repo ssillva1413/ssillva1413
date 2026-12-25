@@ -85,4 +85,5 @@ Estou aberto a novos projetos, oportunidades de trabalho e parcerias.
 
 ---
 
-⭐ Obrigado por visitar meu perfil!
+
+
