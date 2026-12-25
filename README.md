@@ -32,25 +32,6 @@ Tenho experiência prática com desenvolvimento frontend e backend, integração
 
 ---
 
-## 💻 Projetos em destaque
-
-### 🏥 Projeto HMAA
-Desenvolvimento de site institucional para o segmento hospitalar, com páginas informativas, apresentação de serviços e navegação responsiva.
-
-[Ver projeto no GitHub](https://github.com/ssillva1413/Projeto-Hmaa)
-
-### 🎫 Sistema de Tickets
-Sistema de gerenciamento de chamados de suporte técnico, desenvolvido para organizar solicitações e acompanhar atendimentos em ambiente hospitalar.
-
-[Ver projeto no GitHub](https://github.com/ssillva1413/Sistema_Tickets)
-
-### 🌐 Portfólio Profissional
-Meu espaço de apresentação profissional, reunindo projetos, tecnologias e informações sobre meu trabalho.
-
-[Visitar portfólio](https://portfolio-umber-beta-46.vercel.app/)
-
----
-
 ## 🛠️ Serviços
 
 - Desenvolvimento de sites institucionais.
