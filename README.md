@@ -1,56 +1,88 @@
-<h2 data-importer="text" align="left">Hi 👋! My name is  Saulo and I'm a Developer<br>, from Brazil.</h2>
+# 👋 Olá! Eu sou Saulo Silva
 
-###
+### Desenvolvedor Web Full Stack | Brasil 🇧🇷
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/ssillva1413/ssillva1413/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=buefy&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=ssillva1413&locale=en&mode=daily&theme=buefy&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-  <img src="https://raw.githubusercontent.com/ssillva1413/ssillva1413/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=buefy&hide_border=false" height="150" alt="languages graph"  />
+Desenvolvo sites, aplicações web e sistemas personalizados, transformando ideias em soluções digitais funcionais.
+
+Tenho experiência prática com desenvolvimento frontend e backend, integração com bancos de dados e construção de aplicações para necessidades reais.
+
+🌐 **[Acesse meu portfólio profissional](https://portfolio-umber-beta-46.vercel.app/)**
+
+---
+
+## 🚀 Tecnologias e ferramentas
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux" />
 </div>
 
-###
+---
 
-<img data-importer="image" align="right" height="150" src="https://i.ibb.co/qF3t1kPh/cartoon.jpg"  />
+## 💻 Projetos em destaque
 
-###
+### 🏥 Projeto HMAA
+Desenvolvimento de site institucional para o segmento hospitalar, com páginas informativas, apresentação de serviços e navegação responsiva.
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-</div>
+[Ver projeto no GitHub](https://github.com/ssillva1413/Projeto-Hmaa)
 
-###
+### 🎫 Sistema de Tickets
+Sistema de gerenciamento de chamados de suporte técnico, desenvolvido para organizar solicitações e acompanhar atendimentos em ambiente hospitalar.
 
-<div data-importer="socials" align="left">
+[Ver projeto no GitHub](https://github.com/ssillva1413/Sistema_Tickets)
+
+### 🌐 Portfólio Profissional
+Meu espaço de apresentação profissional, reunindo projetos, tecnologias e informações sobre meu trabalho.
+
+[Visitar portfólio](https://portfolio-umber-beta-46.vercel.app/)
+
+---
+
+## 🛠️ Serviços
+
+- Desenvolvimento de sites institucionais.
+- Criação de landing pages.
+- Desenvolvimento de sistemas web.
+- Criação e integração de APIs.
+- Integração com bancos de dados.
+- Manutenção e correção de aplicações.
+- Desenvolvimento de painéis administrativos.
+- Suporte técnico e ambientes Linux.
+
+---
+
+## 📫 Vamos conversar?
+
+Estou aberto a novos projetos, oportunidades de trabalho e parcerias.
+
+<div align="left">
   <a href="https://www.instagram.com/saulo__silva/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://discord.com/users/895430325960835092" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="35" alt="Instagram" />
   </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ssillva1413@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="35" alt="Gmail" />
   </a>
   <a href="https://www.linkedin.com/in/saulo-silva-2196811a9/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/ssillva1413" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&style=for-the-badge" height="35" alt="GitHub" />
   </a>
 </div>
 
-###
+---
 
-<br clear="both">
-
-<img data-importer="snake" src="https://raw.githubusercontent.com/ssillva1413/ssillva1413/snake-output/snake.svg" alt="Snake animation" />
-
-###
+⭐ Obrigado por visitar meu perfil!
